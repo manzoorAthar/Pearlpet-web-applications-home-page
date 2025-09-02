@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pearlpet Web Applications</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            @apply bg-gray-50 text-gray-800;
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center p-4 min-h-screen">
+    <header class="w-full max-w-4xl text-center mb-8">
+        <!-- Pearlpet Logo and Title -->
+        <div class="flex flex-col items-center mb-6">
+            <img src="https://pearlpet.com/cdn/shop/files/PearlPet_New_Logo_small_circle_full-transparent_background.png"
+                 alt="Pearlpet Logo"
+                 class="h-16 w-auto object-contain"
+                 loading="lazy">
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-blue-900 mt-4">
+                Pearlpet Web Applications
+            </h1>
+        </div>
+    </header>
+
+    <main class="w-full max-w-4xl flex-grow">
+        <!-- Buttons Section -->
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-6 mb-12">
+            <a href="https://manzoorathar.github.io/mrp-calculator-app-4/"
+               class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 px-8 rounded-full transition-transform transform hover:scale-105 duration-300 ease-in-out w-full sm:w-auto text-center"
+               target="_blank" rel="noopener noreferrer">
+                MRP Calculator
+            </a>
+            <a href="https://manzoorathar.github.io/mrp_sticker_Generator_3/"
+               class="bg-teal-600 hover:bg-teal-700 text-white font-semibold py-4 px-8 rounded-full transition-transform transform hover:scale-105 duration-300 ease-in-out w-full sm:w-auto text-center"
+               target="_blank" rel="noopener noreferrer">
+                MRP Sticker Generator
+            </a>
+            <a href="https://manzoorathar.github.io/Courier-Document-Generator-Mass-/"
+               class="bg-purple-600 hover:bg-purple-700 text-white font-semibold py-4 px-8 rounded-full transition-transform transform hover:scale-105 duration-300 ease-in-out w-full sm:w-auto text-center"
+               target="_blank" rel="noopener noreferrer">
+                Mass Courier Document Generator
+            </a>
+        </div>
+
+        <!-- Images Section -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Image 1 -->
+            <div class="rounded-xl overflow-hidden transition-transform transform hover:scale-105 duration-300">
+                <img src="https://pearlpet.com/cdn/shop/files/Pearlpet.jpg?v=1738046588&width=1680"
+                     alt="Pearlpet factory floor"
+                     class="w-full h-auto object-cover"
+                     loading="lazy">
+            </div>
+
+            <!-- Image 2 -->
+            <div class="rounded-xl overflow-hidden transition-transform transform hover:scale-105 duration-300">
+                <img src="https://pearlpet.com/cdn/shop/files/3_1572962d-691c-4653-bd5a-5935a33748c0.jpg?v=1738046439&width=1680"
+                     alt="Close up of a manufacturing machine"
+                     class="w-full h-auto object-cover"
+                     loading="lazy">
+            </div>
+
+            <!-- Image 3 -->
+            <div class="rounded-xl overflow-hidden transition-transform transform hover:scale-105 duration-300">
+                <img src="https://pearlpet.com/cdn/shop/files/CopyofDSC01990copy.jpg?v=1737977179"
+                     alt="Pearlpet factory with employees"
+                     class="w-full h-auto object-cover"
+                     loading="lazy">
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-12 text-sm text-gray-500 text-center">
+        &copy; 2024 Pearlpet Web Applications. All rights reserved.
+    </footer>
+</body>
+</html>
